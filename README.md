@@ -58,15 +58,6 @@ The simulator computes metrics such as:
 
 ---
 
-## **Learning Objectives**
-
-This project was created to explore:
-
-- Queue data structure applications  
-- Discrete-event simulation  
-- Performance analysis of systems  
-- Resource allocation strategies  
-- Algorithmic problem solving  
 
 ---
 
