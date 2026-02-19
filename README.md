@@ -59,6 +59,4 @@ The simulator computes metrics such as:
 ---
 
 
----
-
 
